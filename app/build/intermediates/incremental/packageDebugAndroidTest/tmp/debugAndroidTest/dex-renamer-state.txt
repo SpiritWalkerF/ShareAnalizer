@@ -1,0 +1,4 @@
+#Tue Apr 28 22:47:35 CST 2026
+base.0=D\:\\04.AI\\01.ShareApk\\StockAnalyzer\\app\\build\\intermediates\\dex\\debugAndroidTest\\mergeProjectDexDebugAndroidTest\\0\\classes.dex
+path.0=0/classes.dex
+renamed.0=classes.dex

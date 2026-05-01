@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="add_strategy">新增策略</string>
+    <string name="add_to_watchlist">加入自选</string>
+    <string name="add_watchlist">添加</string>
+    <string name="analysis_report">分析建议</string>
+    <string name="app_name">股票分析</string>
+    <string name="cancel">取消</string>
+    <string name="confirm">确认</string>
+    <string name="delete">删除</string>
+    <string name="execute_screener">执行筛选</string>
+    <string name="record_action">记录操作</string>
+    <string name="refresh">刷新</string>
+    <string name="save_filter">保存筛选条件</string>
+    <string name="search_hint">输入代码或名称搜索</string>
+    <string name="tab_screener">选股器</string>
+    <string name="tab_strategy">策略</string>
+    <string name="tab_watchlist">自选股</string>
+</resources>

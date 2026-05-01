@@ -1,0 +1,4 @@
+com.stockanalyzer.test.app-androidTest-0 D:\04.AI\01.ShareApk\StockAnalyzer\app\build\generated\res\resValues\androidTest\debug
+com.stockanalyzer.test.app-mergeDebugAndroidTestResources-1 D:\04.AI\01.ShareApk\StockAnalyzer\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.stockanalyzer.test.app-mergeDebugAndroidTestResources-2 D:\04.AI\01.ShareApk\StockAnalyzer\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.stockanalyzer.test.app-debugAndroidTest-3 D:\04.AI\01.ShareApk\StockAnalyzer\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources
